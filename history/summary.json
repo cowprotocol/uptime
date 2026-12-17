@@ -413,20 +413,20 @@
     "url": "https://bff.cow.fi/8453/markets/0xc694a91e6b071bF030A18BD3053A7fE09B6DaE69-0x4200000000000000000000000000000000000006/slippageTolerance",
     "icon": "https://icons.duckduckgo.com/ip3/bff.cow.fi.ico",
     "slug": "bff-slippage-tolerance-base",
-    "status": "down",
+    "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.87%",
-    "uptimeWeek": "99.98%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.50%",
+    "uptimeWeek": "99.93%",
+    "uptimeMonth": "99.98%",
     "uptimeYear": "100.00%",
     "time": 592,
-    "timeDay": 529,
-    "timeWeek": 687,
-    "timeMonth": 730,
+    "timeDay": 566,
+    "timeWeek": 682,
+    "timeMonth": 727,
     "timeYear": 658,
     "dailyMinutesDown": {
       "2026-01-12": 14,
-      "2026-12-17": 2
+      "2026-12-17": 7
     }
   },
   {
