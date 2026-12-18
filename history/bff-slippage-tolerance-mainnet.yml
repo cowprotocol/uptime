@@ -1,7 +1,7 @@
 url: https://bff.cow.fi/1/markets/0xDEf1CA1fb7FBcDC777520aa7f396b4E015F497aB-0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2/slippageTolerance
-status: up
-code: 200
-responseTime: 896
-lastUpdated: 2026-12-17T23:03:46.283Z
+status: down
+code: 503
+responseTime: 474
+lastUpdated: 2026-12-18T03:20:05.169Z
 startTime: 2024-08-14T14:19:54.904Z
 generator: Upptime <https://github.com/upptime/upptime>
