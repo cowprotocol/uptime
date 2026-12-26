@@ -152,22 +152,22 @@
     "url": "https://api.cow.fi/mainnet/api/v1/quote",
     "icon": "https://icons.duckduckgo.com/ip3/api.cow.fi.ico",
     "slug": "quote-api-mainnet",
-    "status": "down",
+    "status": "up",
     "uptime": "99.46%",
-    "uptimeDay": "99.64%",
-    "uptimeWeek": "99.95%",
-    "uptimeMonth": "99.99%",
+    "uptimeDay": "99.52%",
+    "uptimeWeek": "99.93%",
+    "uptimeMonth": "99.98%",
     "uptimeYear": "99.98%",
-    "time": 2721,
-    "timeDay": 4491,
-    "timeWeek": 3929,
-    "timeMonth": 3266,
-    "timeYear": 2572,
+    "time": 2720,
+    "timeDay": 4195,
+    "timeWeek": 3893,
+    "timeMonth": 3276,
+    "timeYear": 2575,
     "dailyMinutesDown": {
       "2026-01-16": 54,
       "2026-02-03": 26,
       "2026-02-05": 20,
-      "2026-12-26": 5
+      "2026-12-26": 7
     }
   },
   {
@@ -175,21 +175,21 @@
     "url": "https://api.cow.fi/xdai/api/v1/quote",
     "icon": "https://icons.duckduckgo.com/ip3/api.cow.fi.ico",
     "slug": "quote-api-gnosis-chain",
-    "status": "down",
+    "status": "up",
     "uptime": "99.45%",
-    "uptimeDay": "99.68%",
-    "uptimeWeek": "99.95%",
+    "uptimeDay": "99.55%",
+    "uptimeWeek": "99.94%",
     "uptimeMonth": "99.99%",
     "uptimeYear": "99.99%",
-    "time": 2085,
-    "timeDay": 3040,
-    "timeWeek": 1372,
-    "timeMonth": 989,
-    "timeYear": 1869,
+    "time": 2080,
+    "timeDay": 2903,
+    "timeWeek": 1512,
+    "timeMonth": 1039,
+    "timeYear": 1871,
     "dailyMinutesDown": {
       "2026-01-26": 41,
       "2026-03-27": 15,
-      "2026-12-26": 5
+      "2026-12-26": 7
     }
   },
   {
@@ -197,20 +197,20 @@
     "url": "https://api.cow.fi/arbitrum_one/api/v1/quote",
     "icon": "https://icons.duckduckgo.com/ip3/api.cow.fi.ico",
     "slug": "quote-api-arbitrum-one",
-    "status": "down",
+    "status": "up",
     "uptime": "99.45%",
-    "uptimeDay": "99.71%",
-    "uptimeWeek": "99.96%",
+    "uptimeDay": "99.58%",
+    "uptimeWeek": "99.94%",
     "uptimeMonth": "99.99%",
-    "uptimeYear": "99.97%",
-    "time": 2954,
-    "timeDay": 4502,
-    "timeWeek": 3973,
-    "timeMonth": 3795,
-    "timeYear": 3002,
+    "uptimeYear": "99.96%",
+    "time": 2957,
+    "timeDay": 4255,
+    "timeWeek": 3949,
+    "timeMonth": 3794,
+    "timeYear": 3004,
     "dailyMinutesDown": {
       "2026-03-24": 179,
-      "2026-12-26": 4
+      "2026-12-26": 6
     }
   },
   {
@@ -218,19 +218,19 @@
     "url": "https://api.cow.fi/base/api/v1/quote",
     "icon": "https://icons.duckduckgo.com/ip3/api.cow.fi.ico",
     "slug": "quote-api-base",
-    "status": "down",
+    "status": "up",
     "uptime": "99.15%",
-    "uptimeDay": "99.75%",
-    "uptimeWeek": "99.96%",
+    "uptimeDay": "99.61%",
+    "uptimeWeek": "99.94%",
     "uptimeMonth": "99.99%",
     "uptimeYear": "100.00%",
-    "time": 2367,
-    "timeDay": 3148,
-    "timeWeek": 1738,
-    "timeMonth": 1295,
-    "timeYear": 2224,
+    "time": 2365,
+    "timeDay": 2326,
+    "timeWeek": 1620,
+    "timeMonth": 1276,
+    "timeYear": 2220,
     "dailyMinutesDown": {
-      "2026-12-26": 4
+      "2026-12-26": 6
     }
   },
   {
@@ -238,19 +238,19 @@
     "url": "https://api.cow.fi/avalanche/api/v1/quote",
     "icon": "https://icons.duckduckgo.com/ip3/api.cow.fi.ico",
     "slug": "quote-api-avalanche",
-    "status": "down",
+    "status": "up",
     "uptime": "99.15%",
-    "uptimeDay": "99.78%",
-    "uptimeWeek": "99.97%",
+    "uptimeDay": "99.64%",
+    "uptimeWeek": "99.95%",
     "uptimeMonth": "99.99%",
     "uptimeYear": "100.00%",
-    "time": 2076,
-    "timeDay": 3210,
-    "timeWeek": 1455,
-    "timeMonth": 1087,
-    "timeYear": 1889,
+    "time": 2069,
+    "timeDay": 2416,
+    "timeWeek": 1386,
+    "timeMonth": 1079,
+    "timeYear": 1887,
     "dailyMinutesDown": {
-      "2026-12-26": 3
+      "2026-12-26": 5
     }
   },
   {
@@ -258,17 +258,17 @@
     "url": "https://api.cow.fi/polygon/api/v1/quote",
     "icon": "https://icons.duckduckgo.com/ip3/api.cow.fi.ico",
     "slug": "quote-api-polygon",
-    "status": "down",
+    "status": "up",
     "uptime": "99.12%",
-    "uptimeDay": "99.81%",
-    "uptimeWeek": "99.97%",
+    "uptimeDay": "99.67%",
+    "uptimeWeek": "99.95%",
     "uptimeMonth": "99.99%",
     "uptimeYear": "99.96%",
-    "time": 2221,
-    "timeDay": 3041,
-    "timeWeek": 1307,
-    "timeMonth": 1020,
-    "timeYear": 2007,
+    "time": 2219,
+    "timeDay": 2237,
+    "timeWeek": 1232,
+    "timeMonth": 1009,
+    "timeYear": 2004,
     "dailyMinutesDown": {
       "2026-02-12": 26,
       "2026-04-26": 17,
@@ -276,7 +276,7 @@
       "2026-05-02": 22,
       "2026-05-04": 51,
       "2026-05-08": 81,
-      "2026-12-26": 3
+      "2026-12-26": 5
     }
   },
   {
@@ -284,19 +284,19 @@
     "url": "https://api.cow.fi/bnb/api/v1/quote",
     "icon": "https://icons.duckduckgo.com/ip3/api.cow.fi.ico",
     "slug": "quote-api-bnb",
-    "status": "down",
+    "status": "up",
     "uptime": "98.50%",
-    "uptimeDay": "99.85%",
-    "uptimeWeek": "99.98%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.70%",
+    "uptimeWeek": "99.96%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "100.00%",
-    "time": 1516,
-    "timeDay": 4553,
-    "timeWeek": 3956,
-    "timeMonth": 3389,
-    "timeYear": 1476,
+    "time": 1523,
+    "timeDay": 4241,
+    "timeWeek": 3918,
+    "timeMonth": 3396,
+    "timeYear": 1481,
     "dailyMinutesDown": {
-      "2026-12-26": 2
+      "2026-12-26": 4
     }
   },
   {
