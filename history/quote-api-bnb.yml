@@ -1,7 +1,7 @@
 url: https://api.cow.fi/bnb/api/v1/quote
-status: down
-code: 502
-responseTime: 5295
-lastUpdated: 2026-12-26T14:42:22.404Z
+status: up
+code: 200
+responseTime: 3617
+lastUpdated: 2026-12-26T14:46:43.920Z
 startTime: 2025-09-10T11:02:20.947Z
 generator: Upptime <https://github.com/upptime/upptime>
