@@ -1,7 +1,7 @@
 url: https://api.cow.fi/polygon/api/v1/quote
-status: down
-code: 502
-responseTime: 5394
-lastUpdated: 2026-12-26T14:41:50.244Z
+status: up
+code: 200
+responseTime: 629
+lastUpdated: 2026-12-26T14:46:35.527Z
 startTime: 2025-06-20T14:21:15.264Z
 generator: Upptime <https://github.com/upptime/upptime>
